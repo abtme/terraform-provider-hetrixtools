@@ -1,0 +1,7 @@
+terraform-provider-hetrixtools
+dist/
+*.test
+.terraform/
+*.tfstate*
+.terraform.lock.hcl
+local-test/
